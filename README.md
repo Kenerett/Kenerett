@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ismayil Kalbiyev
+# Ismayil Hajiyev
 ### Robotics Engineer · AI Researcher · Founder
 
 *Building autonomous systems at the intersection of robotics, computer vision, and machine learning*
