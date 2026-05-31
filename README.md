@@ -101,8 +101,6 @@ I am currently leading **AIRT** (Azerbaijan Intelligent Robotics Technologies), 
 
 ## 📫 Contact
 
-- 🌐 Portfolio: [keneret.pythonanywhere.com](https://keneret.pythonanywhere.com)
-- 🔗 Links: [linktr.ee/Amos_root](https://linktr.ee/Amos_root)
 - 🏢 Company: [airt.az](https://airt.az)
 - 📍 Baku, Azerbaijan
 
