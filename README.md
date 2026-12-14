@@ -1,111 +1,17 @@
 <div align="center">
 
 # Ismayil Hajiyev
-### Robotics Engineer · AI Researcher · Founder
 
-*Building autonomous systems at the intersection of robotics, computer vision, and machine learning*
+Robotics and AI Engineer
 
+Founder of [AIRT](https://airt.az)
 
-</div>
+<br>
 
----
+I build robots and AI agents.
 
-## 🧭 About Me
+<br>
 
-I'm a robotics engineer and founder based in Baku, Azerbaijan. I build autonomous systems that operate in real, unstructured environments — from quadruped robots for industrial inspection to autonomous field robots. My work spans the full stack: from low-level kinematics and embedded firmware to reinforcement learning pipelines and computer vision.
+[airt.az](https://airt.az)
 
-I am currently leading **AIRT** (Azerbaijan Intelligent Robotics Technologies), where we develop **AID-1** — a quadruped robot designed for autonomous inspection in oil & gas and defense environments.
-
-- 🎓 BSc student, Azerbaijan State Oil and Industry University (ADNSU)
-- 🏢 Founder & CEO, [AIRT](https://airt.az) — deeptech robotics startup, Baku
-- 🔬 Research focus: legged locomotion, SLAM, sim-to-real transfer, industrial robotics
-
----
-
-## 🏆 Highlights
-
-| | |
-|---|---|
-| 🥇 | **IMechE SOFE 2026 — National Winner**, Azerbaijan (advancing to regional stage) |
-| 🤖 | **AID-1 Quadruped Robot** — autonomous inspection platform for ATEX Zone 2 environments |
-| 🌊 | **Sweepy** — autonomous beach-cleaning robot  |
-| 🏭 | **AWR** — 6-DOF autonomous welding robot registered for Teknofest 2026 Roboleague |
-| 🎯 | **IDDA/ASOIU Incubation** — Demo Day winner |
-
-
----
-
-## 🤖 Featured Projects
-
-### AID-1 — Autonomous Industrial Quadruped
-> *AIRT's flagship platform. Quadruped robot for inspection in oil & gas facilities.*
-
-- Reinforcement learning locomotion via **Isaac Lab / Isaac Sim** (PPO)
-- **LiDAR SLAM** for autonomous navigation in GPS-denied environments  
-- **YOLOv8** computer vision: PPE detection, anomaly detection, thermal inspection
-- Custom **QDD actuators** (quasi-direct-drive) for compliant, high-torque joints
-- ROS2 architecture with modular sensor fusion
-- Targeting **ATEX Zone 2** certification (only ANYbotics ANYmal certified globally)
-- Web control dashboard (Django + WebSocket)
-
-**Stack:** ROS2 · Python · C++ · Isaac Lab · YOLOv8 · SLAM · OpenCV · Django
-
----
-
-### Sweepy — Autonomous Beach Cleaning Robot
-> *Autonomous mobile robot for coastal waste collection. Full sensor fusion pipeline.*
-
-
-
-
----
-
-### ARA — Autonomous Robotic Arm (3 versions)
-
-- Custom **cycloidal reducer design** (Python CAD generation scripts)
-
-
----
-
-
----
-
-## 🛠️ Technical Stack
-
-#### Robotics & Autonomous Systems
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
-![Isaac Lab](https://img.shields.io/badge/Isaac%20Lab-76B900?style=flat&logo=nvidia&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat&logo=opencv&logoColor=black)
-![MoveIt](https://img.shields.io/badge/MoveIt2-FF6B00?style=flat&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
-![Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat&logo=nvidia&logoColor=white)
-
-#### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-
-
-#### ML / AI
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Isaac Lab](https://img.shields.io/badge/Isaac%20Lab%20RL-76B900?style=flat&logo=nvidia&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat&logoColor=white)
-
-#### Web & Software
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-
----
-
----
-
-## 📫 Contact
-
-- 🏢 Company: [airt.az](https://airt.az)
-- 📍 Baku, Azerbaijan
-
----
-
-<div align="center">
-<i>Open to research collaborations, graduate opportunities, and industrial robotics partnerships.</i>
 </div>
