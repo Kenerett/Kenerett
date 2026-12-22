@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=190&section=header&text=Ismayil%20Hajiyev&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Robotics%20%26%20AI%20engineer%20%C2%B7%20Founder%20of%20AIRT&descAlignY=58&descSize=18" alt="Ismayil Hajiyev - Robotics and AI engineer, founder of AIRT" />
+<img src="assets/header.png" alt="Ismayil Hajiyev - Robotics and AI engineer, founder of AIRT" width="100%" />
 
 [![Website](https://img.shields.io/badge/airt.az-b68cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airt.az)
 [![Location](https://img.shields.io/badge/Baku%2C%20Azerbaijan-24243e?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
@@ -61,7 +61,5 @@ kinematics, simulation, control and the AI that drives them.
 <div align="center">
 
 [**airt.az**](https://airt.az) · Baku
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=90&section=footer" alt="" />
 
 </div>
