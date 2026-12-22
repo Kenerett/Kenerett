@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.png" alt="Ismayil Hajiyev - Systems and Control Engineer, robots and AI agents, founder of AIRT" width="100%" />
+<img src="assets/header-v2.png" alt="Ismayil Hajiyev - Systems and Control Engineer, robots and AI agents, founder of AIRT" width="100%" />
 
 [![Website](https://img.shields.io/badge/airt.az-b68cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airt.az)
 [![Location](https://img.shields.io/badge/Baku%2C%20Azerbaijan-24243e?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
