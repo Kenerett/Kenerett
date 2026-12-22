@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="assets/header.png" alt="Ismayil Hajiyev - Robotics and AI engineer, founder of AIRT" width="100%" />
+<img src="assets/header.png" alt="Ismayil Hajiyev - Systems and Control Engineer, robots and AI agents, founder of AIRT" width="100%" />
 
 [![Website](https://img.shields.io/badge/airt.az-b68cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airt.az)
 [![Location](https://img.shields.io/badge/Baku%2C%20Azerbaijan-24243e?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-[![Robotics](https://img.shields.io/badge/Robotics-302b63?style=for-the-badge&logo=probot&logoColor=white)](#)
 [![AI](https://img.shields.io/badge/AI%20agents-0f0c29?style=for-the-badge&logo=anthropic&logoColor=white)](#)
 
-**I build robots that walk, inspect, and think. And the software around them.**
+**Systems & Control Engineer. I work with robots and AI agents.**
 
 </div>
 
@@ -15,19 +14,16 @@
 
 ## What I do
 
-I run [**AIRT**](https://airt.az), a robotics team from Baku. We design the robots ourselves: mechanics, electronics,
-kinematics, simulation, control and the AI that drives them.
+I'm a systems and control engineer. I run [**AIRT**](https://airt.az), a robotics team from Baku, and work on two things:
 
-- **Legged robots**: quadrupeds on servos and on BLDC actuators, 5-bar leg linkages, gait generation, sim-to-real
-- **Simulation and digital twins**: MuJoCo, URDF/CAD pipelines, reinforcement learning
-- **Autonomous inspection**: our AID-2 platform
-- **AI agents**: multi-agent tooling for engineering work
+- **Robots**: legged robots and inspection platforms, from CAD and simulation to control and real hardware
+- **AI agents**: teams of agents that do engineering work around the robots
 
 ## Featured work
 
 | Project | What it is |
 |---|---|
-| **AID-1** *(going open source)* | Quadruped robot: MuJoCo simulation, 5-bar leg kinematics, trot gait, web control panel, full CAD |
+| **AID-1** *(going open source)* | Quadruped robot: simulation, control, web interface, full CAD |
 | [**octo**](https://github.com/Kenerett/octo) | Desktop helper for working with AI agents |
 | [**robotic_arm**](https://github.com/Kenerett/robotic_arm) | Robotic arm project |
 | [**archimate-html-exporter**](https://github.com/Kenerett/archimate-html-exporter) | Export ArchiMate models to interactive HTML reports |
